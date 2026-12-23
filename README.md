@@ -21,6 +21,7 @@ https://github.com/user-attachments/assets/7ffdfde5-2028-4936-b61c-092b2cf224c3
 |------------| -------------|
 | **Hyprland** |  |
 | **KDE Plasma** | [@ExistingPerson08](https://github.com/ExistingPerson08) |
+| **Mango** | [@iceyio](https://github.com/iceyio) |
 | **Niri** |  |
 | **Sway** | [@alterNERDtive](https://github.com/alterNERDtive) |
 
@@ -100,6 +101,9 @@ hl.bind("PAUSE", hl.dsp.exec_cmd("wl-freeze -a"))
 
 # KDE Plasma
 ## Settings -> Keyboard -> Shortcuts -> Add New (Command or Script...) -> Add a script that launches `wl-freeze -a`
+
+# Mango
+bind=NONE,Pause,spawn,wl-freeze -a
 
 # Niri
 binds {
