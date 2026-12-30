@@ -43,7 +43,7 @@ Usage: wl-freeze (-a | -p <pid> | -n <name> | -c <command>) [options]
 
 Utility to suspend a game process (and other programs) in Wayland compositors.
 
-Supported compositors: Hyprland, KWin (KDE Plasma), Niri, Sway
+Supported compositors: Hyprland, KWin (KDE Plasma), Mango, Niri, Sway
 
 Options:
   -h, --help            show help message
@@ -124,6 +124,9 @@ function getPidByActive() {
       ;;
     kde|plasma)
       PID=$(kdotool getactivewindow getwindowpid)
+      ;;
+    mango|mango:*)
+      PID=$(mmsg get focusing-client | jq '.pid')
       ;;
     niri)
       local niri_pid proc_name
